@@ -1,0 +1,23 @@
+{
+ "slug": "bufflobookmark",
+ "name": "BuffloBookmark",
+ "kind": "linux",
+ "version": "v8",
+ "display_version": "0.8.0",
+ "released_at": "2026-12-20",
+ "summary": "Import, back up, export and clean browser bookmarks and history (v0.8.0).",
+ "category": "데스크톱·유틸리티",
+ "title_ko": "BuffloBookmark",
+ "title_en": "BuffloBookmark",
+ "oneline_ko": "Import, back up, export and clean browser bookmarks and history (v0.8.0).",
+ "oneline_en": "Import, back up, export and clean browser bookmarks and history (v0.8.0).",
+ "intro_ko": "Import, back up, export and clean browser bookmarks and history (v0.8.0).",
+ "intro_en": "Import, back up, export and clean browser bookmarks and history (v0.8.0).",
+ "install_ko": "",
+ "install_en": "",
+ "file_name": "",
+ "github_url": "https://github.com/bufflo-apps/BuffloBookmark",
+ "download_url": "https://github.com/bufflo-apps/BuffloBookmark/releases/download/v0.8.0/BuffloBookmark_0.8.0_amd64.AppImage",
+ "icon_url": "https://raw.githubusercontent.com/bufflo-apps/BuffloBookmark/main/docs/icon.png",
+ "screenshot_url": ""
+}
